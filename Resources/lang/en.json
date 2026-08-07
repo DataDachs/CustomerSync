@@ -1,0 +1,18 @@
+{
+    "CustomerSync Settings": "CustomerSync Settings",
+    "Integration Name": "Integration Name",
+    "Integration Type": "Integration Type",
+    "Active": "Active",
+    "Allowed Domains (CORS)": "Allowed Domains (CORS)",
+    "Secret Key": "Secret Key",
+    "Field Mapping": "Field Mapping",
+    "Save Settings": "Save Settings",
+    "Delete Integration": "Delete Integration",
+    "Integration settings saved.": "Integration settings saved.",
+    "Integration deleted.": "Integration deleted.",
+    "Integration not active.": "Integration not active.",
+    "Origin not allowed.": "Origin not allowed.",
+    "Invalid signature.": "Invalid signature.",
+    "Invalid payload or missing email.": "Invalid payload or missing email.",
+    "Payload expired.": "Payload expired."
+}

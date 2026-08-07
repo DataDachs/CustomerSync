@@ -1,0 +1,22 @@
+{
+    "name": "Customer Sync",
+    "alias": "customersync",
+    "description": "Sync customer profile fields and CRM custom fields from WHMCS, WordPress, and custom PHP websites.",
+    "version": "1.0.0",
+    "detailsUrl": "https://github.com/DataDachs/Freescout---CustomerSync",
+    "author": "DataDachs",
+    "authorUrl": "https://www.datadachs.eu",
+    "requiredAppVersion": "1.8.0",
+    "license": "GPL-3.0",
+    "keywords": [],
+    "active": 0,
+    "order": 0,
+    "providers": [
+        "Modules\\CustomerSync\\Providers\\CustomerSyncServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

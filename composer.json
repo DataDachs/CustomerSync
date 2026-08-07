@@ -1,0 +1,25 @@
+{
+    "name": "freescout/customersync-module",
+    "description": "Customer Sync module for FreeScout.",
+    "authors": [
+        {
+            "name": "DataDachs",
+            "email": "support@datadachs.eu"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\CustomerSync\\Providers\\CustomerSyncServiceProvider"
+            ],
+            "aliases": {
+                
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\CustomerSync\\": ""
+        }
+    }
+}
