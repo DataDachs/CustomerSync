@@ -2,7 +2,7 @@
     "name": "Customer Sync",
     "alias": "customersync",
     "description": "Sync customer profile fields and CRM custom fields from WHMCS, WordPress, and custom PHP websites.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "detailsUrl": "https://github.com/DataDachs/CustomerSync",
     "latestVersionUrl": "https://raw.githubusercontent.com/DataDachs/CustomerSync/main/VERSION",
     "latestVersionZipUrl": "https://github.com/DataDachs/CustomerSync/archive/refs/heads/main.zip",
